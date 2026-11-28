@@ -1,0 +1,11 @@
+[
+  {
+    "id": "pikipiki-piman",
+    "title": "ぴきぴきピーマン",
+    "age": "1〜7歳",
+    "count": 12,
+    "description": "ぴきぴき！ ぷんぷん！ おこりんぼうのピーマンがおいしくなる物語。",
+    "cover": "books/pikipiki-piman/00.webp",
+    "file": "books/pikipiki-piman.json"
+  }
+]
